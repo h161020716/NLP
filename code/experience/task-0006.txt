@@ -1,0 +1,9 @@
+hiding_Easter_eggs | 200 training episodes. Example 1380. Manipulation order occurs 148/200 times. Observed 1 pickup before the first placement in 193/200 episodes. Hand labels estimate grip only (L left, R right). Check current views and payload identity before changing phase. Move annotations suggest boundaries. Consult the matching phase before choosing a stance, on a grip change or after stalled progress. A chunk cap alone does not end a skill.
+1. move to wicker_basket / pick up wicker_basket from lawn [empty→L]
+2. move to tree / place wicker_basket on lawn [L=wicker_basket→empty]
+3. pick up easter_egg from wicker_basket [empty→unknown]
+4. place easter_egg on lawn next to tree [unknown→empty]
+5. move to wicker_basket / pick up easter_egg from wicker_basket [empty→unknown]
+6. place easter_egg on lawn next to tree [unknown→empty]
+7. move to wicker_basket / pick up easter_egg from wicker_basket [empty→unknown]
+8. place easter_egg on lawn next to tree [unknown→empty]

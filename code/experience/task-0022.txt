@@ -1,0 +1,9 @@
+putting_shoes_on_rack | 200 training episodes. Example 4522. Manipulation order occurs 33/200 times. Observed 2 pickups before the first placement in 200/200 episodes. Hand labels estimate grip only (L left, R right). Check current views and payload identity before changing phase. Move annotations suggest boundaries. Consult the matching phase before choosing a stance, on a grip change or after stalled progress. A chunk cap alone does not end a skill.
+1. move to sandal / pick up sandal from floors [empty→L]
+2. move to sandal / pick up sandal from floors [L=sandal→LR]
+3. move to hall_tree / place sandal in hall_tree [L=sandal,R=sandal→R]
+4. place sandal in hall_tree [R=sandal→empty]
+5. move to gym_shoe / pick up gym_shoe from floors [empty→L]
+6. move to gym_shoe / pick up gym_shoe from floors [L=gym_shoe→LR]
+7. move to hall_tree / place gym_shoe in hall_tree [L=gym_shoe,R=gym_shoe→R]
+8. place gym_shoe in hall_tree [R=gym_shoe→empty]

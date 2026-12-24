@@ -1,0 +1,9 @@
+schema = 2
+name = "sim-behavior"
+probe = "components.sim.behavior"
+python = ">=3.10,<3.12"
+# OmniGibson and Isaac Sim come from the BEHAVIOR-1K checkout's own conda
+# environment; env_server.py is launched with that interpreter, so nothing is
+# installed from this manifest.
+
+dependencies = []

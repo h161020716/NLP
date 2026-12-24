@@ -1,0 +1,13 @@
+collecting_aluminum_cans | 200 training episodes. Example 17452. Manipulation order occurs 198/200 times. Observed 2 pickups before the first placement in 200/200 episodes. Hand labels estimate grip only (L left, R right). Check current views and payload identity before changing phase. Move annotations suggest boundaries. Consult the matching phase before choosing a stance, on a grip change or after stalled progress. A chunk cap alone does not end a skill.
+1. move to can_of_soda / pick up can_of_soda from floors [empty→R]
+2. move to can_of_soda / pick up can_of_soda from floors [R=can_of_soda→LR]
+3. move to ice_bucket / place can_of_soda in ice_bucket [L=can_of_soda,R=can_of_soda→L]
+4. place can_of_soda in ice_bucket [L=can_of_soda→empty]
+5. move to can_of_soda / pick up can_of_soda from floors [empty→R]
+6. move to can_of_soda / pick up can_of_soda from bed [R=can_of_soda→LR]
+7. move to ice_bucket / place can_of_soda in ice_bucket [L=can_of_soda,R=can_of_soda→L]
+8. place can_of_soda in ice_bucket [L=can_of_soda→empty]
+9. move to can_of_soda / pick up can_of_soda from bed [empty→R]
+10. pick up can_of_soda from bed [R=can_of_soda→LR]
+11. move to ice_bucket / place can_of_soda in ice_bucket [L=can_of_soda,R=can_of_soda→L]
+12. place can_of_soda in ice_bucket [L=can_of_soda→empty]

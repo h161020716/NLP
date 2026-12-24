@@ -1,0 +1,322 @@
+{
+ "t01-i00": {
+  "task": "picking_up_trash",
+  "instance": 0
+ },
+ "t06-i00": {
+  "task": "hiding_Easter_eggs",
+  "instance": 0
+ },
+ "t22-i00": {
+  "task": "putting_shoes_on_rack",
+  "instance": 0
+ },
+ "t54-i00": {
+  "task": "putting_away_toys",
+  "instance": 0
+ },
+ "t76-i00": {
+  "task": "dispose_of_glass",
+  "instance": 0
+ },
+ "t80-i00": {
+  "task": "clean_up_broken_glass",
+  "instance": 0
+ },
+ "t87-i00": {
+  "task": "collecting_aluminum_cans",
+  "instance": 0
+ },
+ "t94-i00": {
+  "task": "dispose_of_batteries",
+  "instance": 0
+ },
+ "t01-i01": {
+  "task": "picking_up_trash",
+  "instance": 1
+ },
+ "t06-i01": {
+  "task": "hiding_Easter_eggs",
+  "instance": 1
+ },
+ "t22-i01": {
+  "task": "putting_shoes_on_rack",
+  "instance": 1
+ },
+ "t54-i01": {
+  "task": "putting_away_toys",
+  "instance": 1
+ },
+ "t76-i01": {
+  "task": "dispose_of_glass",
+  "instance": 1
+ },
+ "t80-i01": {
+  "task": "clean_up_broken_glass",
+  "instance": 1
+ },
+ "t87-i01": {
+  "task": "collecting_aluminum_cans",
+  "instance": 1
+ },
+ "t94-i01": {
+  "task": "dispose_of_batteries",
+  "instance": 1
+ },
+ "t01-i02": {
+  "task": "picking_up_trash",
+  "instance": 2
+ },
+ "t06-i02": {
+  "task": "hiding_Easter_eggs",
+  "instance": 2
+ },
+ "t22-i02": {
+  "task": "putting_shoes_on_rack",
+  "instance": 2
+ },
+ "t54-i02": {
+  "task": "putting_away_toys",
+  "instance": 2
+ },
+ "t76-i02": {
+  "task": "dispose_of_glass",
+  "instance": 2
+ },
+ "t80-i02": {
+  "task": "clean_up_broken_glass",
+  "instance": 2
+ },
+ "t87-i02": {
+  "task": "collecting_aluminum_cans",
+  "instance": 2
+ },
+ "t94-i02": {
+  "task": "dispose_of_batteries",
+  "instance": 2
+ },
+ "t01-i03": {
+  "task": "picking_up_trash",
+  "instance": 3
+ },
+ "t06-i03": {
+  "task": "hiding_Easter_eggs",
+  "instance": 3
+ },
+ "t22-i03": {
+  "task": "putting_shoes_on_rack",
+  "instance": 3
+ },
+ "t54-i03": {
+  "task": "putting_away_toys",
+  "instance": 3
+ },
+ "t76-i03": {
+  "task": "dispose_of_glass",
+  "instance": 3
+ },
+ "t80-i03": {
+  "task": "clean_up_broken_glass",
+  "instance": 3
+ },
+ "t87-i03": {
+  "task": "collecting_aluminum_cans",
+  "instance": 3
+ },
+ "t94-i03": {
+  "task": "dispose_of_batteries",
+  "instance": 3
+ },
+ "t01-i04": {
+  "task": "picking_up_trash",
+  "instance": 4
+ },
+ "t06-i04": {
+  "task": "hiding_Easter_eggs",
+  "instance": 4
+ },
+ "t22-i04": {
+  "task": "putting_shoes_on_rack",
+  "instance": 4
+ },
+ "t54-i04": {
+  "task": "putting_away_toys",
+  "instance": 4
+ },
+ "t76-i04": {
+  "task": "dispose_of_glass",
+  "instance": 4
+ },
+ "t80-i04": {
+  "task": "clean_up_broken_glass",
+  "instance": 4
+ },
+ "t87-i04": {
+  "task": "collecting_aluminum_cans",
+  "instance": 4
+ },
+ "t94-i04": {
+  "task": "dispose_of_batteries",
+  "instance": 4
+ },
+ "t01-i05": {
+  "task": "picking_up_trash",
+  "instance": 5
+ },
+ "t06-i05": {
+  "task": "hiding_Easter_eggs",
+  "instance": 5
+ },
+ "t22-i05": {
+  "task": "putting_shoes_on_rack",
+  "instance": 5
+ },
+ "t54-i05": {
+  "task": "putting_away_toys",
+  "instance": 5
+ },
+ "t76-i05": {
+  "task": "dispose_of_glass",
+  "instance": 5
+ },
+ "t80-i05": {
+  "task": "clean_up_broken_glass",
+  "instance": 5
+ },
+ "t87-i05": {
+  "task": "collecting_aluminum_cans",
+  "instance": 5
+ },
+ "t94-i05": {
+  "task": "dispose_of_batteries",
+  "instance": 5
+ },
+ "t01-i06": {
+  "task": "picking_up_trash",
+  "instance": 6
+ },
+ "t06-i06": {
+  "task": "hiding_Easter_eggs",
+  "instance": 6
+ },
+ "t22-i06": {
+  "task": "putting_shoes_on_rack",
+  "instance": 6
+ },
+ "t54-i06": {
+  "task": "putting_away_toys",
+  "instance": 6
+ },
+ "t76-i06": {
+  "task": "dispose_of_glass",
+  "instance": 6
+ },
+ "t80-i06": {
+  "task": "clean_up_broken_glass",
+  "instance": 6
+ },
+ "t87-i06": {
+  "task": "collecting_aluminum_cans",
+  "instance": 6
+ },
+ "t94-i06": {
+  "task": "dispose_of_batteries",
+  "instance": 6
+ },
+ "t01-i07": {
+  "task": "picking_up_trash",
+  "instance": 7
+ },
+ "t06-i07": {
+  "task": "hiding_Easter_eggs",
+  "instance": 7
+ },
+ "t22-i07": {
+  "task": "putting_shoes_on_rack",
+  "instance": 7
+ },
+ "t54-i07": {
+  "task": "putting_away_toys",
+  "instance": 7
+ },
+ "t76-i07": {
+  "task": "dispose_of_glass",
+  "instance": 7
+ },
+ "t80-i07": {
+  "task": "clean_up_broken_glass",
+  "instance": 7
+ },
+ "t87-i07": {
+  "task": "collecting_aluminum_cans",
+  "instance": 7
+ },
+ "t94-i07": {
+  "task": "dispose_of_batteries",
+  "instance": 7
+ },
+ "t01-i08": {
+  "task": "picking_up_trash",
+  "instance": 8
+ },
+ "t06-i08": {
+  "task": "hiding_Easter_eggs",
+  "instance": 8
+ },
+ "t22-i08": {
+  "task": "putting_shoes_on_rack",
+  "instance": 8
+ },
+ "t54-i08": {
+  "task": "putting_away_toys",
+  "instance": 8
+ },
+ "t76-i08": {
+  "task": "dispose_of_glass",
+  "instance": 8
+ },
+ "t80-i08": {
+  "task": "clean_up_broken_glass",
+  "instance": 8
+ },
+ "t87-i08": {
+  "task": "collecting_aluminum_cans",
+  "instance": 8
+ },
+ "t94-i08": {
+  "task": "dispose_of_batteries",
+  "instance": 8
+ },
+ "t01-i09": {
+  "task": "picking_up_trash",
+  "instance": 9
+ },
+ "t06-i09": {
+  "task": "hiding_Easter_eggs",
+  "instance": 9
+ },
+ "t22-i09": {
+  "task": "putting_shoes_on_rack",
+  "instance": 9
+ },
+ "t54-i09": {
+  "task": "putting_away_toys",
+  "instance": 9
+ },
+ "t76-i09": {
+  "task": "dispose_of_glass",
+  "instance": 9
+ },
+ "t80-i09": {
+  "task": "clean_up_broken_glass",
+  "instance": 9
+ },
+ "t87-i09": {
+  "task": "collecting_aluminum_cans",
+  "instance": 9
+ },
+ "t94-i09": {
+  "task": "dispose_of_batteries",
+  "instance": 9
+ }
+}

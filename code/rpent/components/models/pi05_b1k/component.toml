@@ -1,0 +1,8 @@
+schema = 2
+name = "model-pi05_b1k"
+probe = "components.models.pi05_b1k"
+python = ">=3.10,<3.13"
+# server.py is launched with the openpi environment that holds the BEHAVIOR-1K
+# training code and its JAX checkpoints, so nothing is installed from this manifest.
+
+dependencies = []

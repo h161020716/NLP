@@ -1,0 +1,10 @@
+schema = 2
+name = "robot-behavior"
+probe = "robots.behavior"
+planner = true
+python = ">=3.10,<3.13"
+# The simulator (sim-behavior) and the action model (model-pi05_b1k) run with
+# their own interpreters and are reached over RPC, so this environment only
+# needs the planner layer.
+
+dependencies = []

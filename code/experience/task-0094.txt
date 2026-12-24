@@ -1,0 +1,11 @@
+dispose_of_batteries | 200 training episodes. Example 18949. Manipulation order occurs 76/200 times. Observed 2 pickups before the first placement in 200/200 episodes. Hand labels estimate grip only (L left, R right). Check current views and payload identity before changing phase. Move annotations suggest boundaries. Consult the matching phase before choosing a stance, on a grip change or after stalled progress. A chunk cap alone does not end a skill.
+1. move to trash_can / pick up trash_can from floors [empty→R]
+2. move to battery / pick up battery from cabinet [R=trash_can→LR]
+3. place battery in trash_can [L=battery,R=trash_can→R]
+4. move to wooden_door / open door wooden_door [R=trash_can→R]
+5. move to battery / pick up battery from desk [R=trash_can→LR]
+6. place battery in trash_can [L=battery,R=trash_can→R]
+7. push to swivel_chair / desk [R=trash_can→R]
+8. move to battery / pick up battery from desk [R=trash_can→LR]
+9. place battery in trash_can [L=battery,R=trash_can→R]
+10. move to floors / place trash_can on floors [R=trash_can→empty]

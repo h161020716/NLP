@@ -1,0 +1,9 @@
+picking_up_trash | 200 training episodes. Example 341. Manipulation order occurs 189/200 times. Observed 2 pickups before the first placement in 200/200 episodes. Hand labels estimate grip only (L left, R right). Check current views and payload identity before changing phase. Move annotations suggest boundaries. Consult the matching phase before choosing a stance, on a grip change or after stalled progress. A chunk cap alone does not end a skill.
+1. move to trash_can / pick up trash_can from floors [empty→R]
+2. move to can_of_soda / pick up can_of_soda from floors [R=trash_can→LR]
+3. place can_of_soda in trash_can [L=can_of_soda,R=trash_can→R]
+4. move to can_of_soda / pick up can_of_soda from floors [R=trash_can→LR]
+5. place can_of_soda in trash_can [L=can_of_soda,R=trash_can→R]
+6. move to can_of_soda / pick up can_of_soda from floors [R=trash_can→LR]
+7. place can_of_soda in trash_can [L=can_of_soda,R=trash_can→R]
+8. place trash_can on floors [R=trash_can→empty]

@@ -1,0 +1,11 @@
+dispose_of_glass | 199 training episodes. Example 15299. Manipulation order occurs 95/199 times. Observed 1 pickup before the first placement in 199/199 episodes. Hand labels estimate grip only (L left, R right). Check current views and payload identity before changing phase. Move annotations suggest boundaries. Consult the matching phase before choosing a stance, on a grip change or after stalled progress. A chunk cap alone does not end a skill.
+1. move to trash_can / pick up trash_can from floors [empty→LR]
+2. move to floors / place trash_can on floors [L=trash_can,R=trash_can→empty]
+3. move to water_glass / pick up water_glass from countertop [empty→L]
+4. move to water_glass / pick up water_glass from countertop [L=water_glass→LR]
+5. move to trash_can / place water_glass in trash_can [L=water_glass,R=water_glass→R]
+6. place water_glass in trash_can [R=water_glass→empty]
+7. move to water_glass / pick up water_glass from countertop [empty→L]
+8. pick up water_glass from countertop [L=water_glass→LR]
+9. move to trash_can / place water_glass in trash_can [L=water_glass,R=water_glass→R]
+10. place water_glass in trash_can [R=water_glass→empty]

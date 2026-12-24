@@ -1,0 +1,71 @@
+{
+  "picking_up_trash": {
+    "run": "mem8-7Z4rcnl3-t01-on",
+    "notes": [
+      "The first call ended empty-handed. Later the right hand held the bin rim while the left picked cans.",
+      "The bin-side wrist showed the first two cans inside. All three releases used arm mode."
+    ],
+    "evidence": [[2747, 3003], [3259, 3419], [4351, 4436]],
+    "pickups": [["bin", "right", 1101, 1677], ["can while carrying bin", "left", 2139, 2747]]
+  },
+  "hiding_Easter_eggs": {
+    "run": "mem8-7Z4rcnl3-t06-on",
+    "notes": [
+      "Two late body calls on a distant, tentative basket left both hands empty. No egg was moved.",
+      "Consider getting a fresh view of the eggs early enough to leave time for carrying and hiding."
+    ],
+    "evidence": [[10920, 11048], [11325, 11430]]
+  },
+  "putting_shoes_on_rack": {
+    "run": "mem8-7Z4rcnl3-t22-on",
+    "notes": [
+      "After approaching, the left wrist saw the shoe opening centered before pickup.",
+      "At the shelf the shoe still moved with the hand. Check the wrist and finger opening for release."
+    ],
+    "evidence": [[7077, 7717]],
+    "pickups": [["shoe", "left", 1737, 2665]]
+  },
+  "putting_away_toys": {
+    "run": "mem8-7Z4rcnl3-t54-on",
+    "notes": [
+      "After a right-hand miss, the figure was in the left wrist view. The left hand then picked it up.",
+      "The free wrist showed the toy inside the box after release."
+    ],
+    "evidence": [[1269, 1589], [2247, 2599]],
+    "pickups": [["figure after miss", "left", 1589, 1909]]
+  },
+  "dispose_of_glass": {
+    "run": "mem8-7Z4rcnl3-t76-on",
+    "notes": [
+      "After repositioning, the left wrist already looked down at the rim when this pickup began.",
+      "The left hand later opened while the right held the bin."
+    ],
+    "evidence": [[1173, 1493], [8915, 9427]],
+    "pickups": [["glass after alignment", "left", 1493, 1685]]
+  },
+  "clean_up_broken_glass": {
+    "run": "mem8-7Z4rcnl3-t80-on",
+    "notes": [
+      "Small pieces left the head view during pickup. Check the wrist and finger opening for a grasp.",
+      "Recheck the floor after a transfer before revisiting an old detection."
+    ],
+    "evidence": [[2201, 2681], [5021, 5213], [7662, 7982], [10014, 10206]]
+  },
+  "collecting_aluminum_cans": {
+    "run": "mem8-7Z4rcnl3-t87-on",
+    "notes": [
+      "One body call picked up two neighboring cans. The example tracks only the right-hand can.",
+      "Over the bucket the right hand released first, then the left. Check both wrists between releases."
+    ],
+    "evidence": [[951, 1191], [2810, 3162], [3162, 3418]],
+    "pickups": [["can after alignment", "right", 1191, 1671]]
+  },
+  "dispose_of_batteries": {
+    "run": "mem8-7Z4rcnl3-t94-on",
+    "notes": [
+      "The battery was visible in the head view, but both hands stayed empty through body and arm calls.",
+      "Consider checking wrist alignment and the change in finger opening before repeating the approach."
+    ],
+    "evidence": [[819, 899], [5601, 6001], [6001, 6369]]
+  }
+}

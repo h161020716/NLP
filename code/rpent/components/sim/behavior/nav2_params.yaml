@@ -1,0 +1,58 @@
+# Nav2 1.1.20 (Humble) for HV_NAV2=1: nav2_side.py runs these two nodes. Our planner picks the route and the
+# turns; Nav2 drives one constant-heading leg at a time as a point robot on the free-space slice we publish on /map.
+# Every value below differs from the node's or plugin's own default in 1.1.20 (or is required, having none); the
+# reason is on its line. The speed limits are set at launch from HV_NAV_SPEED (nav2_side.py).
+controller_server:
+  ros__parameters:
+    use_sim_time: true                       # all time is the simulator's /clock
+    # A WallRate loop: a step waits for the next cycle after its pose went out, one period (smoke7: 33.1 ms at
+    # 30 Hz; smoke9: 16.6 ms at 60 Hz, 0.04 cores, the same commands step for step).
+    controller_frequency: 60.0
+    # The costmap takes a new slice at its next update, after the goal may have started: let the controller fail
+    # (zero command) for up to 3 simulator steps before it aborts (default 0: abort at once, smoke4).
+    failure_tolerance: 0.1
+    goal_checker:
+      xy_goal_tolerance: 0.05                # never stop short of the leg end our follower waits for (it pops a turn cell at 0.05 m)
+    FollowPath:
+      # Holonomic, heading held by our follower: x and y velocity only.
+      min_vel_x: -0.45                       # required (default 0); our routes back out. Overridden at launch
+      max_vel_x: 0.45                        # required; today's 0.4 x HV_NAV_SPEED (1.5) x 0.75 m/s. Overridden
+      min_vel_y: -0.45                       # required; strafing. Overridden at launch
+      max_vel_y: 0.45                        # required. Overridden at launch
+      max_speed_xy: 0.45                     # required; the same bound on the combined speed. Overridden at launch
+      acc_lim_x: 2.5                         # required by the trajectory simulation; nav2_bringup's example value
+      acc_lim_y: 2.5                         # same as x for a holonomic base
+      decel_lim_x: -2.5                      # nav2_bringup's example value
+      decel_lim_y: -2.5                      # same as x
+      vy_samples: 20                         # as many as vx (default 5): legs strafe as much as they drive
+      linear_granularity: 0.05               # check every map cell along a trajectory (default 0.5 m jumps thin bands of the slice)
+      sim_time: 0.8                          # default 1.7 s decelerates 3-4 s before every leg end (smoke10: 251 vs 162 steps for 2 m)
+      critics: ["BaseObstacle", "PathDist", "GoalDist"]  # required; the example set without the heading critics
+      BaseObstacle.scale: 0.02               # nav2_bringup's example weights
+      PathDist.scale: 32.0
+      GoalDist.scale: 24.0
+
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      use_sim_time: true
+      robot_radius: 0.0                      # a point: the slice already holds the body (footprint_padding 0.01 stays)
+      # A fixed window. Resized to each slice (not rolling), DWB's PathDist grid kept the size it had at the goal
+      # and controller_server crashed (SIGSEGV in CostmapQueue::enqueueCell, smoke2/diag3).
+      rolling_window: true
+      width: 3                               # metres: twice nav2_link.MARGIN_M, so the window stays inside the slice
+      height: 3
+      resolution: 0.05                       # the slice's (default 0.1 would merge the one-cell escape strips)
+      plugins: ["static_layer", "inflation_layer"]  # the slice is the only obstacle source
+      static_layer:
+        plugin: "nav2_costmap_2d::StaticLayer"
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+      update_frequency: 60.0                 # take a new slice within one control cycle (WallRate)
+
+lifecycle_manager:
+  ros__parameters:
+    use_sim_time: true
+    autostart: true                          # configure and activate the server at start
+    node_names: ["controller_server"]         # required
+    bond_timeout: 0.0                        # no bond: the clock stands still for minutes while the Agent thinks

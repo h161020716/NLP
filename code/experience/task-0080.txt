@@ -1,0 +1,7 @@
+clean_up_broken_glass | 200 training episodes. Example 16025. Manipulation order occurs 200/200 times. Observed 2 pickups before the first placement in 200/200 episodes. Hand labels estimate grip only (L left, R right). Check current views and payload identity before changing phase. Move annotations suggest boundaries. Consult the matching phase before choosing a stance, on a grip change or after stalled progress. A chunk cap alone does not end a skill.
+1. move to broken_glass / pick up broken_glass from floors [empty→R]
+2. move to broken_glass / pick up broken_glass from floors [R=broken_glass→LR]
+3. move to trash_can / place broken_glass in trash_can [L=broken_glass,R=broken_glass→L]
+4. place broken_glass in trash_can [L=broken_glass→empty]
+5. move to broken_glass / pick up broken_glass from floors [empty→L]
+6. move to trash_can / place broken_glass in trash_can [L=broken_glass→empty]

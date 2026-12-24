@@ -1,10 +1,10 @@
-# SceneRUA: evaluation results
+# SceneRUA: A Scene-Grounded Robot-Use Agent Harness for General Mobile Manipulation
 
 **Question.** How much can a robot-use agent improve a frozen vision-language-action (VLA) policy on household mobile manipulation?
 
 **Headline number.** On 80 episodes of eight BEHAVIOR-1K tasks, SceneRUA reaches a success rate of 58.8% (Q-score 0.757). The same frozen pi0.5 checkpoint alone reaches 23.8% (0.580).
 
-This repository accompanies the course report of Group 127. It contains the score of every episode and the script that recomputes the reported numbers.
+This repository accompanies the course report of Group 127. It contains the source code of the system, the score of every episode, and the script that recomputes the reported numbers.
 
 ## Reproduce the tables
 
@@ -22,6 +22,7 @@ The script prints Table 1, the bootstrap intervals, the McNemar test, the effici
 | `data/episodes.csv` | Q-score and success of 3 methods on 8 tasks x 10 instances; steps and driving distance for pi0.5 and SceneRUA |
 | `data/experience_ablation.csv` | Results with 1, 10, and 200 demonstrations per task and with exploration notes |
 | `reproduce.py` | Recomputes the reported numbers from these files |
+| `code/` | Source code of the evaluated system, with its own [README](code/README.md) |
 
 ## Evaluation setup
 
@@ -34,4 +35,4 @@ The script prints Table 1, the bootstrap intervals, the McNemar test, the effici
 
 ## Not included
 
-The agent code, prompts, and model weights are not included, because the related paper is still in preparation. The script reproduces the reported numbers from the recorded scores. It does not rerun the simulation.
+The pi0.5 weights, the raw episode logs, and the videos are not included. `reproduce.py` works from the recorded scores and does not rerun the simulation. Rerunning the episodes needs BEHAVIOR-1K, the weights, and the setup described in `code/README.md`.
