@@ -1,0 +1,5 @@
+experience,q_score,solved,episodes,completed_calls,policy_calls
+1 demonstration per task,0.656,5,8,11,130
+10 demonstrations,0.679,4,8,16,109
+200 demonstrations,0.879,6,8,29,100
+200 demonstrations + notes,0.823,6,8,34,113
